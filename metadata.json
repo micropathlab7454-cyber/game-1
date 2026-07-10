@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Warrior",
+  "description": "An immersive dark fantasy action RPG featuring real-time canvas combat, fluid virtual joysticks, weapons, quests, and full Room saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
